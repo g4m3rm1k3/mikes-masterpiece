@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- DOCTYPE tells the browser this is HTML5 -->
+
+<html lang="en">
+  <!-- lang="en" helps screen readers and search engines -->
+
+  <head>
+    <!-- HEAD contains metadata - not visible on page -->
+
+    <meta charset="UTF-8" />
+    <!-- UTF-8 encoding supports all characters/langauges -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Makes page repsponsive on mobile - sets initail zoom level -->
+
+    <title>Mastercam PMD - File Manager</title>
+    <!-- Shows in browser tab -->
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- Links external CSS file - browser will request style.css separately -->
+  </head>
+
+  <body>
+    <!-- BODY contains visible content-->
+
+    <header>
+      <!-- Semantic header element for top section -->
+      <h1>Mastercam PDM File Manager</h1>
+      <p>Manage your NC files with ease</p>
+    </header>
+
+    <main>
+      <!-- Main content area - should contain primary content -->
+
+      <section id="file-list-section">
+        <!-- Section groups related content -->
+
+        <h2>Managed Files</h2>
+
+        <div id="error-message" style="display: none">
+          <!-- Hidden by default, will show if errors occur -->
+          <!-- Using inline style here for simplicity -->
+        </div>
+        <div id="file-list">
+          <!-- This will be populated by JavaScript -->
+          <!-- Staring empty - loadFiles() will add cards here -->
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+    <!-- Load JavaScript LAST so HTML is parsed before JS runs -->
+    <!-- Browser will request app.js and execute it -->
+  </body>
+</html>
